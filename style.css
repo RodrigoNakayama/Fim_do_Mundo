@@ -1,0 +1,21 @@
+/* VVVV lista nav VVVV */
+.nav {
+    flex-direction: row;
+    justify-content: end;
+    padding: 0;
+    gap: 5px;
+    display: flex;
+}
+
+ul {
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+}
+
+/* VVVV imagem VVVV */
+.banana {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
